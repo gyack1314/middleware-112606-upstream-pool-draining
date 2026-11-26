@@ -1,0 +1,15 @@
+[
+  "cancel",
+  "closed",
+  "connected",
+  "data",
+  "dial",
+  "drain",
+  "finish",
+  "inspect",
+  "quota",
+  "request",
+  "restart",
+  "route",
+  "sent"
+]

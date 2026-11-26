@@ -1,0 +1,12 @@
+{"at":0,"kind":"quota","record":{"endpoint":"trainer","normal":1,"surge":0}}
+{"at":0,"kind":"route","record":{"endpoint":"trainer","rev":1,"generation":"g1","protocol":"h2","max_streams":3}}
+{"at":1,"kind":"request","record":{"id":"east","origin":"east","endpoint":"trainer","protocol":"h2","mode":"short"}}
+{"at":2,"kind":"dial","record":{"id":"d1","origin":"east","endpoint":"trainer","generation":"g1","protocol":"h2"}}
+{"at":3,"kind":"cancel","record":{"id":"east"}}
+{"at":4,"kind":"request","record":{"id":"west","origin":"west","endpoint":"trainer","protocol":"h2","mode":"short"}}
+{"at":5,"kind":"connected","record":{"dial":"d1","conn":"east-conn"}}
+{"at":6,"kind":"inspect","record":{"id":"west"}}
+{"at":7,"kind":"closed","record":{"conn":"east-conn"}}
+{"at":8,"kind":"dial","record":{"id":"d2","origin":"west","endpoint":"trainer","generation":"g1","protocol":"h2"}}
+{"at":9,"kind":"connected","record":{"dial":"d2","conn":"west-conn"}}
+{"at":10,"kind":"sent","record":{"id":"west","conn":"west-conn","stream_id":1}}
